@@ -6,6 +6,7 @@ import { TooltipProvider } from '../components/ui/tooltip'
 import appCss from '../styles.css?url'
 
 export const Route = createRootRoute({
+  notFoundComponent: () => <div>Rota não encontrada</div>,
   head: () => ({
     meta: [
       {
